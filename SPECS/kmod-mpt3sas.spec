@@ -1,6 +1,6 @@
 %global pkg mpt3sas
 
-%global kernel_version_min 4.18.0-305.el8
+%global driver_version 4.18.0-305.el8
 
 %global kernel_version 4.18.0-305.12.1.el8_4
 
@@ -27,7 +27,7 @@ Summary:          LSI MPT Fusion SAS 3.0 Device (%{pkg}) driver
 License:          GPLv2
 URL:              https://www.kernel.org/
 
-Source0:          %{pkg}-%{kernel_version_min}.tar.xz
+Source0:          %{pkg}-%{driver_version}.tar.xz
 Patch1:           0001-add-deprecated-ids.patch
 
 ExclusiveArch:    x86_64 aarch64
@@ -73,7 +73,7 @@ mpt2sas adapters:
 
 
 %prep
-%autosetup -p1 -n %{pkg}-%{kernel_version_min}
+%autosetup -p1 -n %{pkg}-%{driver_version}
 
 
 %build
