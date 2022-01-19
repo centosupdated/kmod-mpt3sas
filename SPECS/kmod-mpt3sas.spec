@@ -17,7 +17,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.14.0.24
-Release:          9%{?dist}
+Release:          10%{?dist}
 Summary:          LSI MPT Fusion SAS 3.0 Device (%{pkg}) driver
 
 License:          GPLv2
@@ -26,7 +26,7 @@ URL:              https://www.kernel.org/
 Source0:          %{pkg}-%{driver_version}.tar.xz
 Patch1:           0001-add-deprecated-ids.patch
 
-ExclusiveArch:    x86_64 aarch64
+ExclusiveArch:    x86_64 aarch64 ppc64le
 
 BuildRequires:    elfutils-libelf-devel
 BuildRequires:    gcc
@@ -141,6 +141,9 @@ fi
 
 
 %changelog
+* Wed Jan 19 2022 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14.0.24-10
+- Enable ppc64le
+
 * Wed Jan 19 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.24-9
 - Rebuild for 5.14.0-44.el9
 
