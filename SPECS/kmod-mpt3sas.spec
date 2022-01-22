@@ -140,7 +140,7 @@ fi
 %files
 %defattr(644,root,root,755)
 /lib/modules/%{kernel_version}.%{_arch}
-%license COPYING
+%license LICENSES
 %config(noreplace) %{_sysconfdir}/depmod.d/%{pkg}.conf
 
 
