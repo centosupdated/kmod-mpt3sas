@@ -2,7 +2,7 @@
 
 %global driver_version 5.14.0-24.el9
 
-%global kernel_version 5.14.0-44.el9
+%global kernel_version 5.14.0-47.el9
 
 %global debug_package %{nil}
 
@@ -17,7 +17,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.14.0.24
-Release:          10%{?dist}
+Release:          11%{?dist}
 Summary:          LSI MPT Fusion SAS 3.0 Device (%{pkg}) driver
 
 License:          GPLv2
@@ -141,6 +141,9 @@ fi
 
 
 %changelog
+* Tue Jan 25 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.24-11
+- Rebuild for 5.14.0-47.el9
+
 * Wed Jan 19 2022 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.14.0.24-10
 - Enable ppc64le
 
