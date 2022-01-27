@@ -55,6 +55,11 @@ Requires(post):   %{_sbindir}/weak-modules
 Requires(postun): %{_sbindir}/weak-modules
 
 
+%if "%{version}" == "5.14.0.24" && "%{release}" == "10%{?dist}"
+Obsoletes:        kmod-%{pkg} = %{?epoch:%{epoch}:}%{version}-9%{?dist}
+%endif
+
+
 %description
 This package provides the LSI MPT Fusion SAS 3.0 Device (%{pkg}) driver.
 Compared to the in-kernel driver this driver re-enables support for deprecated
