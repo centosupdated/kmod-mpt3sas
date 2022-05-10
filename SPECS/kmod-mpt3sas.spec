@@ -1,8 +1,8 @@
 %global pkg mpt3sas
 
-%global driver_version 4.18.0-348.el8
+%global driver_version 4.18.0-372.9.1.el8
 
-%global kernel_version 4.18.0-348.el8
+%global kernel_version 4.18.0-372.9.1.el8
 
 %global _use_internal_dependency_generator 0
 %global __find_requires /usr/lib/rpm/redhat/find-requires
@@ -20,8 +20,8 @@
 
 
 Name:             kmod-%{pkg}
-Version:          4.18.0.348
-Release:          3%{?dist}
+Version:          4.18.0.372.9.1
+Release:          1%{?dist}
 Summary:          LSI MPT Fusion SAS 3.0 Device (%{pkg}) driver
 
 License:          GPLv2
@@ -155,6 +155,9 @@ fi
 
 
 %changelog
+* Tue May 10 2022 Kmods SIG <sig-kmods@centosproject.org> - 4.18.0.372.9.1-1
+- Update to 4.18.0-372.9.1.el8
+
 * Thu Jan 27 2022 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.348-3
 - Add obsoletes for update path
 
