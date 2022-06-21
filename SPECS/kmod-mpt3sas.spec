@@ -2,7 +2,7 @@
 
 %global driver_version 5.14.0-103.el9
 
-%global kernel_version 5.14.0-105.el9
+%global kernel_version 5.14.0-115.el9
 
 %global debug_package %{nil}
 
@@ -17,7 +17,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.14.0.103
-Release:          1%{?dist}
+Release:          2%{?dist}
 Summary:          LSI MPT Fusion SAS 3.0 Device (%{pkg}) driver
 
 License:          GPLv2
@@ -146,6 +146,9 @@ fi
 
 
 %changelog
+* Tue Jun 21 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.103-2
+- Rebuild for 5.14.0-115.el9
+
 * Tue Jun 07 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.103-1
 - Update to 5.14.0-103.el9
 
